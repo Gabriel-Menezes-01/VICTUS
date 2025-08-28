@@ -1,0 +1,560 @@
+/* Register Page Styles */
+
+/* Container principal */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #0f172a 0%, #581c87 50%, #0f172a 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background decorativo */
+.register-background {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, transparent 50%, rgba(236, 72, 153, 0.1) 100%);
+}
+
+.register-bg-blur-1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20rem;
+  height: 20rem;
+  background: linear-gradient(135deg, #10b981, #06d6a0);
+  opacity: 0.25;
+  border-radius: 50%;
+  filter: blur(48px);
+  transform: translate(50%, -50%);
+  animation: pulse 5s ease-in-out infinite;
+}
+
+.register-bg-blur-2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24rem;
+  height: 24rem;
+  background: linear-gradient(315deg, #f59e0b, #eab308);
+  opacity: 0.2;
+  border-radius: 50%;
+  filter: blur(48px);
+  transform: translate(-50%, 50%);
+  animation: pulse 5s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+.register-bg-blur-3 {
+  position: absolute;
+  top: 30%;
+  left: 20%;
+  width: 16rem;
+  height: 16rem;
+  background: linear-gradient(45deg, #3b82f6, #1d4ed8);
+  opacity: 0.15;
+  border-radius: 50%;
+  filter: blur(32px);
+  animation: pulse 5s ease-in-out infinite;
+  animation-delay: 0.8s;
+}
+
+/* Grid pattern overlay */
+.register-grid-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 25px 25px;
+  opacity: 0.4;
+}
+
+/* Form Section */
+.register-form-section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+.register-form-container {
+  width: 100%;
+  max-width: 32rem;
+}
+
+/* Form Header */
+.register-form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.register-form-logo {
+  width: 4rem;
+  height: 4rem;
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.4);
+  animation: float 6s ease-in-out infinite;
+}
+
+.register-form-logo span {
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.register-form-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.register-form-subtitle {
+  color: #94a3b8;
+}
+
+/* Form Card */
+.register-form-card {
+  background: rgba(26, 31, 58, 0.85);
+  backdrop-filter: blur(20px);
+  border-radius: 1.25rem;
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.register-form-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.7), transparent);
+}
+
+/* Form Groups */
+.register-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.register-form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.register-form-label svg {
+  color: #10b981;
+}
+
+/* Input Container */
+.register-input-container {
+  position: relative;
+}
+
+.register-input {
+  width: 100%;
+  padding: 1rem 1rem 1rem 1rem;
+  background: rgba(37, 42, 74, 0.6);
+  border: 2px solid #374151;
+  border-radius: 0.75rem;
+  transition: all 0.2s ease-in-out;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.register-input::placeholder {
+  color: #6b7280;
+}
+
+.register-input:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+  background: rgba(37, 42, 74, 0.9);
+}
+
+.register-input.error {
+  border-color: #ef4444;
+}
+
+.register-input.error:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.register-input.success {
+  border-color: #10b981;
+}
+
+.register-input.success:focus {
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.register-input-password {
+  padding-right: 3rem;
+}
+
+/* Input Status Indicators */
+.register-input-status {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.register-status-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.register-status-icon.success {
+  color: #10b981;
+}
+
+.register-status-icon.error {
+  color: #ef4444;
+}
+
+/* Password Toggle */
+.register-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.register-password-toggle:hover {
+  color: #10b981;
+}
+
+/* Password Strength */
+.register-password-strength {
+  margin-top: 0.75rem;
+}
+
+.register-strength-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.5rem;
+}
+
+.register-strength-bar {
+  width: 100%;
+  height: 0.25rem;
+  background: rgba(55, 65, 81, 0.5);
+  border-radius: 0.125rem;
+  overflow: hidden;
+}
+
+.register-strength-fill {
+  height: 100%;
+  transition: all 0.3s ease-in-out;
+  border-radius: 0.125rem;
+}
+
+.register-strength-fill.weak {
+  width: 25%;
+  background: #ef4444;
+}
+
+.register-strength-fill.fair {
+  width: 50%;
+  background: #f59e0b;
+}
+
+.register-strength-fill.good {
+  width: 75%;
+  background: #3b82f6;
+}
+
+.register-strength-fill.strong {
+  width: 100%;
+  background: #10b981;
+}
+
+.register-strength-text {
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  font-weight: 500;
+}
+
+.register-strength-text.weak {
+  color: #ef4444;
+}
+
+.register-strength-text.fair {
+  color: #f59e0b;
+}
+
+.register-strength-text.good {
+  color: #3b82f6;
+}
+
+.register-strength-text.strong {
+  color: #10b981;
+}
+
+/* Error Messages */
+.register-field-error {
+  color: #ef4444;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Error Alert */
+.register-error-alert {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.register-error-icon {
+  width: 2rem;
+  height: 2rem;
+  background: rgba(239, 68, 68, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-error-text {
+  color: #ef4444;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Submit Button */
+.register-submit-button {
+  width: 100%;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.register-submit-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s ease-in-out;
+}
+
+.register-submit-button:hover::before {
+  left: 100%;
+}
+
+.register-submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px -12px rgba(16, 185, 129, 0.4);
+  background: linear-gradient(135deg, #059669, #10b981);
+}
+
+.register-submit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.register-submit-button:disabled:hover::before {
+  left: -100%;
+}
+
+/* Loading Spinner */
+.register-loading-spinner {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid white;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Divider */
+.register-divider {
+  position: relative;
+  margin: 2rem 0;
+}
+
+.register-divider-line {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+}
+
+.register-divider-border {
+  width: 100%;
+  border-top: 1px solid #374151;
+}
+
+.register-divider-text {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  font-size: 0.875rem;
+}
+
+.register-divider-text span {
+  padding: 0 1rem;
+  background: rgba(26, 31, 58, 0.85);
+  color: #94a3b8;
+}
+
+/* Login Link */
+.register-login-section {
+  text-align: center;
+}
+
+.register-login-text {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+.register-login-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #10b981;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.register-login-link:hover {
+  color: #059669;
+}
+
+.register-login-arrow {
+  transform: translateX(0);
+  transition: transform 0.2s ease-in-out;
+}
+
+.register-login-link:hover .register-login-arrow {
+  transform: translateX(0.25rem);
+}
+
+/* Terms */
+.register-terms {
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-align: center;
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+.register-terms a {
+  color: #10b981;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-terms a:hover {
+  color: #059669;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register-form-section {
+    padding: 1rem;
+  }
+  
+  .register-form-card {
+    padding: 2rem;
+  }
+  
+  .register-form-title {
+    font-size: 1.75rem;
+  }
+}
+
+/* Animations */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.1;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
